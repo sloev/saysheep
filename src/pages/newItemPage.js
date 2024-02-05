@@ -8,7 +8,7 @@ const db = getDb();
 const store = getStore()
 
 export const NewItemPage = () => {
-    return div(
-        "new item"
-    )
+    return div({class:"content"},
+    "new item"
+)
 }
