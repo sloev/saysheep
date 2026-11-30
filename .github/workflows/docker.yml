@@ -1,9 +1,6 @@
 name: Build and Push Relay Docker Image
 
 on:
-  push:
-    branches: [master]
-    paths: ["relay/**", ".github/workflows/docker.yml"]
   workflow_dispatch:
 
 jobs:
